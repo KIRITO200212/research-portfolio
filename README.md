@@ -10,7 +10,7 @@
 
 我用文本特征调整生成路径两端的坐标，并在推理时将两条分支的速度对齐。在 COCO 上，使用相同的 FlowTok-B 主干和训练预算，无额外引导时的 FID-30K 从 **22.39 降至 18.68**。
 
-[查看方法、计算示例与对照实验 →](projects/concordflow.md)
+**[论文原文 · PDF](papers/ConcordFlow.pdf)**　 ·　 [查看方法与对照实验 →](projects/concordflow.md)
 
 [![02　髋关节影像辅助测量，项目负责人](assets/cover-02.svg)](projects/hip-measurement.md)
 

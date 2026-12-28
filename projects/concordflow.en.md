@@ -5,6 +5,8 @@
 **Condition-Aware Coordinate Preconditioning for Structured-Source Flow Matching**  
 AAAI 2027 · Accepted · First author · Text-to-image generation
 
+**[Read the full paper · PDF, 8 pages](../papers/ConcordFlow.pdf)**　 ·　 [Download PDF](https://github.com/KIRITO200212/research-portfolio/raw/main/papers/ConcordFlow.pdf)
+
 FlowTok starts from a representation of the caption. As generation moves toward the image, the contribution of that starting point shrinks. Can the model make better use of the caption while keeping the velocity backbone intact?
 
 ## Changing coordinates
@@ -38,6 +40,10 @@ The numbers are illustrative.
 FID-30K fell by **16.6%** relative to the baseline, alongside a higher image–text similarity score.
 
 **What changes if we alter only the inference rule?** In a separate test, we held the model weights and guidance strength fixed. Aligning the two branches reduced FID-30K from **16.25 to 13.82**. This comparison isolates alignment at inference under a different setup from the table above.
+
+## Paper
+
+Yihe Chi, Quanquan Li, Hongzhen Zhang, Yuxiang Huang, Xidong Xi, Zhaowei Song, Guitao Cao. [ConcordFlow: Condition-Aware Coordinate Preconditioning for Structured-Source Flow Matching](../papers/ConcordFlow.pdf). AAAI 2027.
 
 ---
 

@@ -10,7 +10,7 @@ I study how text can continue to guide image generation when the model reads the
 
 I used text features to shift both endpoints of the generation path and aligned the two branches before guidance. With the same FlowTok-B backbone and training budget, guidance-free FID-30K on COCO fell from **22.39 to 18.68**.
 
-[Explore the method, a worked example and controlled comparisons →](projects/concordflow.en.md)
+**[Full paper · PDF](papers/ConcordFlow.pdf)**　 ·　 [Method and controlled comparisons →](projects/concordflow.en.md)
 
 [![02 · Hip measurement, project lead](assets/cover-02.svg)](projects/hip-measurement.en.md)
 

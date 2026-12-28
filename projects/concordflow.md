@@ -5,6 +5,8 @@
 **Condition-Aware Coordinate Preconditioning for Structured-Source Flow Matching**  
 AAAI 2027 已录用 · 第一作者 · 文本生成图像
 
+**[阅读论文原文 · PDF，8 页](../papers/ConcordFlow.pdf)**　 ·　 [下载 PDF](https://github.com/KIRITO200212/research-portfolio/raw/main/papers/ConcordFlow.pdf)
+
 FlowTok 从文本表征出发生成图像。生成越接近终点，文本起点在中间状态中的权重就越小。如何让模型更充分地利用文本条件，同时保留原有的速度网络？
 
 ## 从坐标入手
@@ -38,6 +40,10 @@ FlowTok 从文本表征出发生成图像。生成越接近终点，文本起点
 FID-30K 相对下降 **16.6%**，图文匹配得分也有所提升。
 
 **只改变推理规则，结果还会变化吗？** 在另一组对照中，固定同一份模型权重和引导强度，只改变两条分支的对齐方式。FID-30K 从 **16.25 降至 13.82**。这组实验单独检验推理时的坐标对齐，和上表的训练对照采用不同设置。
+
+## 论文信息
+
+Yihe Chi, Quanquan Li, Hongzhen Zhang, Yuxiang Huang, Xidong Xi, Zhaowei Song, Guitao Cao. [ConcordFlow: Condition-Aware Coordinate Preconditioning for Structured-Source Flow Matching](../papers/ConcordFlow.pdf). AAAI 2027.
 
 ---
 
